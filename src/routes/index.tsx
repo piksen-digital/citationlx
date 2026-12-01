@@ -325,7 +325,7 @@ function Index() {
           <a href="#how-it-works" className="transition hover:text-foreground">How it works</a>
           <a href="#faq" className="transition hover:text-foreground">FAQ</a>
           <a href="/guides" className="transition hover:text-foreground">Guides</a>
-          <a href="mailto:cantrell22@hotmail.com?subject=Feature%20suggestion%20for%20CitationLX" className="transition hover:text-foreground">Suggest a feature</a>
+          <a href="https://citationlx.online/privacy" className="transition hover:text-foreground">Privacy & terms</a>
           <a href="https://www.paypal.com/donate/?business=georgec.ignite%40gmail.com&currency_code=USD&item_name=Buy%20the%20CitationLX%20maintainer%20a%20coffee&source=url" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-medium text-accent transition hover:opacity-80">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5" aria-hidden="true"><path d="M10 2v2" /><path d="M14 2v2" /><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /><path d="M6 2v2" /></svg>
             Buy the maintainer a coffee
