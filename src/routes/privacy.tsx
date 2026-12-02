@@ -137,6 +137,11 @@ function PrivacyPolicy() {
       </article>
 
       <footer className="border-t py-8 text-center text-xs text-muted-foreground">
+        <p className="mb-2">
+          <a className="transition hover:text-foreground" href="/privacy">Privacy</a>
+          {" · "}
+          <a className="transition hover:text-foreground" href="/terms">Terms</a>
+        </p>
         <p>Metadata from DataCite &amp; Crossref public APIs. CitationLX runs entirely in your browser — nothing is stored.</p>
       </footer>
     </div>
